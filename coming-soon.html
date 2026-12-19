@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coming soon — Art &amp; Soul</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,500;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=4" />
+  <style>
+    .soon { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 120px 24px 60px; }
+    .soon__title { margin: 18px 0 0; font-weight: 500; color: var(--red); font-size: clamp(48px, 9vw, 120px); line-height: 1; letter-spacing: 0.02em; }
+    .soon__text { margin: 22px auto 40px; max-width: 460px; font-size: 18px; line-height: 1.6; }
+    .soon__text em { color: var(--gold); }
+    .soon .header__logo img { width: max(120px, calc(162 * var(--u))); height: auto; }
+  </style>
+</head>
+<body class="textured">
+  <header class="header">
+    <a href="index.html#top" class="header__icon" aria-label="Back to home"><img src="assets/icon-left.svg" width="25" height="25" alt="" /></a>
+    <a href="index.html#top" class="header__logo" aria-label="Art &amp; Soul home"><img src="assets/logo.svg" width="162" height="49" alt="Art &amp; Soul" /></a>
+    <span></span>
+  </header>
+
+  <main class="soon">
+    <div>
+      <p class="eyebrow">COMING SOON</p>
+      <h1 class="soon__title" id="pageTitle">This page</h1>
+      <p class="soon__text">We’re still putting this together. In the meantime, <em>explore the gallery</em> on our home page.</p>
+      <a class="btn btn--outline" href="index.html#top">
+        <span>BACK HOME</span>
+        <span class="btn__icon">
+          <img src="assets/btn-circle.svg" width="26" height="26" alt="" />
+          <img class="btn__arrow" src="assets/arrow.svg" width="12" height="12" alt="" />
+        </span>
+      </a>
+    </div>
+  </main>
+
+  <script>
+    const page = new URLSearchParams(location.search).get("page");
+    if (page) {
+      document.getElementById("pageTitle").textContent = page;
+      document.title = page + " — Art & Soul";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Art &amp; Soul — Gallery</title>
+  <meta name="description" content="Gallery Art & Soul — a discourse of aesthetic dialogues across the historical timeline of Indian Art." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Besley is the serif from the design. Sofia Pro is a paid font; Outfit is a free stand-in until a Sofia Pro kit is added. -->
+  <link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,500;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- bump ?v= when you change CSS/JS so visitors get the new version -->
+  <link rel="stylesheet" href="css/styles.css?v=4" />
+  <link rel="preload" as="image" href="assets/landing-color.jpg" />
+</head>
+<body class="is-landing">
+
+  <!-- ============ LANDING ============ -->
+  <section class="landing" id="landing" aria-label="Welcome">
+    <img class="landing__bw" src="assets/landing-color.jpg" alt="Landscape, oil on canvas, 2018" />
+    <canvas class="landing__paint" id="paintCanvas" aria-hidden="true"></canvas>
+
+    <img class="landing__logo" src="assets/logo-white.svg" width="146" height="43" alt="Art &amp; Soul" />
+
+    <div class="landing__copy">
+      <h1 class="landing__title">
+        <span class="l1">Art makes you</span>
+        <span class="l2">see what you</span>
+        <span class="l3">didn’t know you felt</span>
+      </h1>
+      <p class="landing__hint" id="paintHint">USE YOUR CURSOR TO PAINT THE ARTWORK</p>
+    </div>
+
+    <button class="btn btn--red landing__enter" id="enterSite" type="button">
+      <span>ENTER SITE</span>
+      <span class="btn__icon">
+        <img src="assets/btn-circle-white.svg" width="26" height="26" alt="" />
+        <img class="btn__arrow" src="assets/arrow-white.svg" width="12" height="12" alt="" />
+      </span>
+    </button>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu__scrim" data-close-menu></div>
+    <nav class="menu__panel" aria-label="Main">
+      <img class="menu__watermark" src="assets/menu-watermark.svg" width="645" height="780" alt="" />
+      <button class="menu__close" type="button" data-close-menu>
+        <span class="menu__close-pill">
+          <span>CLOSE MENU</span>
+          <span class="btn__icon">
+            <img src="assets/btn-circle.svg" width="26" height="26" alt="" />
+            <img class="btn__arrow" src="assets/arrow.svg" width="12" height="12" alt="" />
+          </span>
+        </span>
+        <img src="assets/icon-right.svg" width="25" height="25" alt="" />
+      </button>
+      <ul class="menu__list">
+        <li><a href="#artists" data-link="artists" data-label="Artists"><span class="menu__num">01.</span><span class="menu__label">Artists</span></a></li>
+        <li><a href="#exhibitions" data-link="exhibitions" data-label="Exhibitions"><span class="menu__num">02.</span><span class="menu__label">Exhibitions</span></a></li>
+        <li><a href="#" data-link="publications" data-label="Publications"><span class="menu__num">03.</span><span class="menu__label">Publications</span></a></li>
+        <li><a href="#" data-link="publicProjects" data-label="Public Projects"><span class="menu__num">04.</span><span class="menu__label">Public Projects</span></a></li>
+        <li><a href="#about" data-link="about" data-label="About"><span class="menu__num">05.</span><span class="menu__label">About</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- ============ HOME ============ -->
+  <main class="home textured" id="home" aria-hidden="true">
+
+    <header class="header">
+      <a href="#top" class="header__icon" aria-label="Back to top"><img src="assets/icon-left.svg" width="25" height="25" alt="" /></a>
+      <a href="#top" class="header__logo" aria-label="Art &amp; Soul home"><img src="assets/logo.svg" width="162" height="49" alt="Art &amp; Soul" /></a>
+      <button class="header__icon header__menu" id="openMenu" type="button" aria-label="Open menu"><img src="assets/icon-right.svg" width="25" height="25" alt="" /></button>
+    </header>
+
+    <!-- Fold 1: hero with floating circles -->
+    <section class="hero" id="top">
+      <div class="hero__circles" aria-hidden="true">
+        <img class="circle c1" src="assets/circle-1.png" alt="" />
+        <img class="circle c2" src="assets/circle-2.png" alt="" />
+        <img class="circle c3" src="assets/circle-3.png" alt="" />
+        <img class="circle c4" src="assets/circle-4.png" alt="" />
+        <img class="circle c5" src="assets/circle-5.png" alt="" />
+        <img class="circle c6" src="assets/circle-6.png" alt="" />
+        <img class="circle c7" src="assets/circle-7.png" alt="" />
+        <img class="circle c8" src="assets/circle-8.png" alt="" />
+        <img class="circle c9" src="assets/circle-9.png" alt="" />
+      </div>
+      <div class="hero__copy">
+        <p class="eyebrow">WELCOME TO GALLERY ART &amp; SOUL</p>
+        <h2 class="hero__title">Art is <em>ubiquitous...</em><br />if we could learn<br />to see it.</h2>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="Scroll down"><img src="assets/scroll-down.svg" width="37" height="37" alt="" /></a>
+    </section>
+
+    <img class="rule" src="assets/line.svg" width="1200" height="1" alt="" />
+
+    <!-- Who we are -->
+    <section class="about reveal" id="about">
+      <img class="about__quote" src="assets/quote.svg" width="31" height="37" alt="" />
+      <p class="eyebrow about__label">WHO WE ARE</p>
+      <p class="about__text">The gallery pursues a discourse within India and overseas of aesthetic dialogues, producing spectacles that vary in genre, materiality and conceptual thought across the historical timeline of <em>Indian Art.</em></p>
+    </section>
+
+    <!-- Recent works slider -->
+    <section class="recent" id="exhibitions" aria-roledescription="carousel" aria-label="Recent works">
+      <div class="slider" id="slider">
+        <div class="slider__track" id="sliderTrack"><!-- slides injected by main.js --></div>
+      </div>
+      <p class="recent__swipe">SWIPE LEFT</p>
+      <div class="drag-cursor" id="dragCursor" aria-hidden="true">DRAG</div>
+    </section>
+
+    <!-- Director's quote -->
+    <section class="director textured">
+      <div class="director__images">
+        <div class="frame frame--a reveal"><img src="assets/gallery-1.jpg" alt="Gallery interior with paintings on white walls" loading="lazy" /></div>
+        <div class="frame frame--b reveal"><img src="assets/gallery-1.jpg" alt="" loading="lazy" /></div>
+        <div class="frame frame--c reveal"><img src="assets/gallery-2.jpg" alt="Visitors at an exhibition opening" loading="lazy" /></div>
+      </div>
+      <blockquote class="director__quote reveal">
+        <p>“It is my belief that art is transformational. It alters the spectrum through which we view the world-sometimes alerting, always reflecting.</p>
+        <p>By forging a connection with our minds through our sensorial perceptions, visual and otherwise, the artist reaches deep within to impact the soul - therein completing the transaction.”</p>
+        <img class="director__dots" src="assets/dots.svg" width="29" height="5" alt="" />
+        <footer>
+          <cite>Dr. Tarana Khubchandani</cite>
+          <span>Director of Art &amp; Soul</span>
+        </footer>
+      </blockquote>
+    </section>
+
+    <!-- Featured artists -->
+    <section class="artists" id="artists" aria-label="Our featured artists">
+      <div class="artists__stage" id="artistStage"><!-- pills injected by main.js --></div>
+      <div class="artists__info">
+        <p class="eyebrow eyebrow--red">OUR FEATURED ARTISTS</p>
+        <div class="artists__swap" id="artistInfo" aria-live="polite">
+          <p class="artists__name" id="artistName"></p>
+          <p class="artists__bio" id="artistBio"></p>
+        </div>
+        <a class="btn btn--outline" href="#" data-link="viewMoreArtists" data-label="Artists">
+          <span>VIEW MORE</span>
+          <span class="btn__icon">
+            <img src="assets/btn-circle.svg" width="26" height="26" alt="" />
+            <img class="btn__arrow" src="assets/arrow.svg" width="12" height="12" alt="" />
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <img class="rule" src="assets/line.svg" width="1200" height="1" alt="" />
+      <div class="footer__grid">
+        <a class="footer__book" href="#" data-link="bookViewing" data-label="Book a Viewing Session">Book a Viewing Session <img src="assets/arrow-footer.svg" width="12" height="12" alt="" /></a>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#artists" data-link="artists">Artists</a><a href="#exhibitions" data-link="exhibitions">Exhibitions</a><a href="#" data-link="publications">Publications</a><a href="#" data-link="publicProjects">Public Projects</a><a href="#about" data-link="about">About</a>
+        </nav>
+        <p class="footer__copy">Copyright @Art&amp;Soul 2024</p>
+
+        <img class="footer__line footer__line--left" src="assets/line-269.svg" width="269" height="1" alt="" />
+        <img class="footer__line footer__line--right" src="assets/line-871.svg" width="871" height="1" alt="" />
+
+        <nav class="footer__social" aria-label="Social">
+          <a href="#" data-link="instagram">Instagram</a><a href="#" data-link="facebook">Facebook</a><a href="#" data-link="linkedin">LinkedIn</a><a href="#" data-link="youtube">Youtube</a>
+        </nav>
+        <nav class="footer__legal" aria-label="Legal">
+          <a href="#" data-link="privacy">Privacy Policy</a><a href="#" data-link="cookies">Cookie Policy</a><a href="#" data-link="terms" data-label="Terms &amp; Conditions">T&amp;C</a>
+        </nav>
+        <img class="footer__line footer__line--right2" src="assets/line-871.svg" width="871" height="1" alt="" />
+      </div>
+      <img class="footer__pattern" src="assets/footer-pattern.svg" width="1200" height="22" alt="" />
+    </footer>
+  </main>
+
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>
